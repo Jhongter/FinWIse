@@ -154,12 +154,6 @@ Todas as rotas abaixo exigem o header `Authorization: Bearer <firebase_id_token>
 
 ---
 
-## ⚠️ Atenção
-
-- O arquivo `.env` **não deve ser versionado** (já está no `.gitignore`). Ele contém credenciais sensíveis do Firebase Admin.
-- O `database.sqlite` gerado localmente também não deve ser enviado para o repositório em produção.
-
----
 
 ## 📄 Licença
 
