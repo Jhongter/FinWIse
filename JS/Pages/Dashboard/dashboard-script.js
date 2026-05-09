@@ -110,7 +110,17 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById("transaction-date").valueAsDate = new Date();
     });
 
-    document.getElementById('logout-btn').addEventListener('click', async () => {
+    document.getElementById('logout-btn').addEventListener('click', () => {
+        document.getElementById('survey-modal').classList.add('active');
+    });
+
+    document.getElementById('survey-yes-btn').addEventListener('click', async () => {
+        window.open('https://docs.google.com/forms/d/e/1FAIpQLScvMX0fHIezz_xwne5lfynoX1-7XwjkWiYQa50jR_vmqgdtrw/viewform', '_blank');
+        await signOut(auth);
+        window.location.href = "../Login/login.html";
+    });
+
+    document.getElementById('survey-no-btn').addEventListener('click', async () => {
         await signOut(auth);
         window.location.href = "../Login/login.html";
     });

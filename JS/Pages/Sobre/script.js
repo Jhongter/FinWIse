@@ -190,7 +190,7 @@ document.addEventListener('DOMContentLoaded', function() {
     document.querySelectorAll('.btn-primary').forEach(btn => {
         btn.addEventListener('click', function() {
             if (this.textContent.includes('Começar') || this.textContent.includes('Criar')) {
-                window.location.href = 'login.html';
+                window.location.href = '../Login/login.html';
             }
         });
     });

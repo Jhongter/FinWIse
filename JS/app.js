@@ -248,6 +248,8 @@ app.get('/sobre.html', servePage('Sobre', 'sobre.html'));
 
 app.get('/dashboard.html', servePage('Dashboard', 'dashboard.html'));
 app.get('/recurso.html', servePage('Recurso', 'recurso.html'));
+app.get('/videos.html', servePage('Dashboard', 'videos.html'));
+app.get('/pesquisa.html', servePage('Dashboard', 'pesquisa.html'));
 
 // Iniciar servidor
 app.listen(PORT, () => {
